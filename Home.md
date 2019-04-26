@@ -8,7 +8,8 @@ Se necesita disponer de 8 campos para poder establecer un precio de venta en fun
 * Precio de venta Nocturno (regular_nigth_price)
 * Precio de venta Festivo (regular_holiday_price)
 * Precio de venta Nocturno/Festivo (regular_night_holiday_price)
-**Clientes VIP**
+
+**Clientes VIP:**
 * Precio de venta VIP (vip_price)
 * Precio de venta Nocturno VIP (regular_nigth_price)
 * Precio de venta Festivo VIP (regular_holiday_price)

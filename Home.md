@@ -11,9 +11,9 @@
 
 **Clientes VIP:**
 * Precio de venta VIP (vip_price)
-* Precio de venta Nocturno VIP (regular_nigth_price)
-* Precio de venta Festivo VIP (regular_holiday_price)
-* Precio de venta Nocturno/Festivo VIP (regular_night_holiday_price)
+* Precio de venta Nocturno VIP (vip_night_price)
+* Precio de venta Festivo VIP (vip_holiday_price)
+* Precio de venta Nocturno/Festivo VIP (vip_night_holiday_price)
 
 2. Heredar la vista formulario para:
 * Ocultar el campo **list_price** (para así poder posicionarlo junto a los otros siete campos).

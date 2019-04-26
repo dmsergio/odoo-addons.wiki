@@ -19,4 +19,6 @@
 * Ocultar el campo **list_price** (para así poder posicionarlo junto a los otros siete campos).
 * Crear una nueva pestaña llamada "**Precios de venta**", en donde se colocarán los ocho campos en total. Sería preferible crear dos grupos para visualizar por una parte los cuatro campos de clientes normales, y los otro campos de clientes VIP.
 * Tanto el ocultar el campo **list_price**, como la visualización de la pestaña con los nuevos campos, debe de poder visualizar/ocultar de forma dinámica en función de:
-    * fasdfasdf
+    * Si el producto activo, su categoría es **OPERARIOS**, se debe de ocultar el campo **list_price** y mostrar la nueva pestaña.
+    * Si es producto activo, su categoría padre es **(nos tienen que confirmar el nombre de la categoría)**, se ocultará el campo **list_price**, y se mostrará la pestaña nueva, pero mostrando únicamente los campos **list_price** y ""vip_price"".
+    * Si es producto no corresponde a ninguno de los anteriores, no se ocultará el campo **list_price**, y se quedará oculta la pestaña.
